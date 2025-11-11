@@ -5,7 +5,7 @@ const assets = [
     type: "luts",
     price: 0,
     author: "A. Creator",
-    file: "https://example.com/assets/cinematic-lut-pack.zip"
+    file: "https://drive.google.com/drive/folders/1h36-_wae5bU3zMh1tTxTsIucCav08Evq?usp=drive_link/assets/cinematic-lut-pack.zip"
   },
   {
     id: "t1",
@@ -13,7 +13,7 @@ const assets = [
     type: "transitions",
     price: 2.99,
     author: "MotionLab",
-    file: "https://example.com/assets/zoom-transition-pack.zip"
+    file: "https://drive.google.com/drive/folders/1h36-_wae5bU3zMh1tTxTsIucCav08Evq?usp=drive_link/assets/zoom-transition-pack.zip"
   },
   {
     id: "s1",
@@ -21,7 +21,7 @@ const assets = [
     type: "sfx",
     price: 0,
     author: "SFXHouse",
-    file: "https://example.com/assets/boom-sfx-pack.zip"
+    file: "https://drive.google.com/drive/folders/1h36-_wae5bU3zMh1tTxTsIucCav08Evq?usp=drive_link/assets/boom-sfx-pack.zip"
   },
   {
     id: "l2",
@@ -29,7 +29,7 @@ const assets = [
     type: "luts",
     price: 1.99,
     author: "Colorist",
-    file: "https://example.com/assets/vintage-film-luts.zip"
+    file: "https://drive.google.com/drive/folders/1h36-_wae5bU3zMh1tTxTsIucCav08Evq?usp=drive_link/assets/vintage-film-luts.zip"
   }
 ];
 
