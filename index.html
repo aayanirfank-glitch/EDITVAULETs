@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EditVault — Free & Premium Assets for Editors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">EV</div>
+      <div>
+        <h1>EditVault</h1>
+        <p class="lead">Free & premium assets for video editors</p>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="search">
+        <input id="searchInput" placeholder="Search assets..." />
+      </div>
+      <button class="btn" id="btnUpload">Upload</button>
+      <button class="btn secondary" id="btnAccount">Account</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="topbar">
+      <div class="filters">
+        <div class="chip" data-filter="all">All</div>
+        <div class="chip" data-filter="free">Free</div>
+        <div class="chip" data-filter="premium">Premium</div>
+        <div class="chip" data-filter="luts">LUTs</div>
+        <div class="chip" data-filter="transitions">Transitions</div>
+        <div class="chip" data-filter="sfx">SFX</div>
+      </div>
+    </div>
+    <section id="assetGrid" class="grid"></section>
+  </main>
+
+  <footer>
+    © 2025 EditVault — Free & premium assets for video editors
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
